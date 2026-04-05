@@ -1,0 +1,258 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/Selytics-v1.0-blue?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/PHP-8.2+-8892BF?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
+  <img src="https://img.shields.io/badge/Free-Forever-success?style=for-the-badge" alt="Free">
+  <img src="https://img.shields.io/badge/Zero-Dependencies-orange?style=for-the-badge" alt="No Dependencies">
+</p>
+
+<h1 align="center">
+  <img src="https://cdn-icons-png.flaticon.com/512/2953/2953060.png" width="50" alt="Selytics Logo">
+  <br>
+  <strong>Selytics</strong>
+</h1>
+
+<p align="center">
+  <em>E-commerce Intelligence Made Simple</em>
+  <br><br>
+  <strong>Built for businesses that want to fly.</strong>
+  <br>
+  <sub>Drop it in. Watch your data come alive. No strings attached.</sub>
+</p>
+
+---
+
+## 🚀 What is Selytics?
+
+**Selytics** is a free, open-source, production-ready e-commerce analytics dashboard that gives you **complete visibility** into your business performance — revenue, margins, inventory, pricing, and marketing — all in one beautiful, modern interface.
+
+Whether you sell on Amazon, Flipkart, Shopify, Meesho, or your own D2C store — **Selytics plugs into any setup in under 60 seconds.** No frameworks. No databases to configure. No monthly subscriptions. Just one file and you're live.
+
+Think of it as your **mission control center** for e-commerce ops — designed for founders, category managers, and operations teams who need **actionable insights, not more dashboards.**
+
+---
+
+## ✨ Why Selytics?
+
+| Feature | What It Does |
+|---------|-------------|
+| 🎯 **8 Core KPIs** | Track Revenue, AOV, Conversion Rate, Gross Margin, Sell-through Rate, ROAS, Days of Inventory, and Total Orders — all with trend indicators |
+| 🏷️ **Product Intelligence** | See your top performers and weak links instantly. Know which products sell, which sit, and which are eating your margins |
+| 💰 **Margin Guardrail** | Enter cost price + selling price → instantly know if you're profitable. Enforces a minimum margin threshold so you never accidentally lose money on a sale |
+| 📦 **Inventory Pulse** | Live stock health monitoring with low-stock alerts. Never run out of your bestsellers again |
+| 🤖 **AI Analyst** | Ask questions in plain English — *"Why did margin drop last week?"*, *"What's the best price for this product?"* — and get smart, data-driven answers |
+| 🎯 **Promotion Tracker** | See what worked, what didn't, and get AI-powered suggestions for your next campaign |
+| 📊 **Multi-Platform View** | Compare performance across Amazon, Flipkart, Blinkit, Zepto, Myntra, Meesho, or any platform you sell on |
+| 🌙 **Beautiful Dark UI** | A stunning, modern interface that looks like a $10K SaaS product — because your data deserves better than boring spreadsheets |
+
+---
+
+## 📸 Dashboard Preview
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🖼️-Add_screenshots_here-lightgrey" alt="Screenshots">
+</p>
+
+> 📌 *Replace the badge above with actual screenshots of the dashboard after deployment.*
+
+---
+
+## ⚡ Quick Start (Literally 3 Steps)
+
+### Prerequisites
+- Any web server with **PHP 8.2+** (Apache, Nginx, XAMPP, shared hosting — anything works)
+
+### Install
+
+```bash
+# 1. Download the file
+wget https://github.com/yourusername/selytics/raw/main/index.php
+
+# 2. Drop it on your server
+cp index.php /var/www/html/
+
+# 3. Open in browser
+# Visit http://your-server/index.php
+```
+
+**That's it. You're live. 🎉**
+
+### Local Testing
+
+```bash
+php -S localhost:8000 index.php
+```
+
+Then open `http://localhost:8000` in your browser.
+
+---
+
+## 🔌 How to Integrate With Your E-commerce Site
+
+Selytics is designed to be **plug-and-play**. Here are 4 ways to add it to your existing setup:
+
+### Option 1: iframe Embed (Fastest — 1 line of code)
+```html
+<iframe src="https://your-server.com/selytics/index.php" width="100%" height="900px" frameborder="0"></iframe>
+```
+Drop this into any admin panel, Shopify store, custom dashboard, or internal tool.
+
+### Option 2: API Integration
+Selytics exposes RESTful PHP endpoints that return JSON. Connect it to any frontend, mobile app, or third-party tool:
+
+```bash
+curl -X POST https://your-server.com/selytics/index.php \
+  -d "action=ai-query" \
+  -d "api_key=your-openai-key" \
+  -d "question=What are my top 3 products?"
+```
+
+### Option 3: White-Label
+Rebrand the colors, logo, and name. Deploy on your own infrastructure. Make it yours.
+
+### Option 4: Direct File Include
+```php
+<?php include 'selytics/index.php'; ?>
+```
+Embed directly into any existing PHP application.
+
+> 💡 **Pro tip:** Replace the demo PHP arrays with real database queries (MySQL, PostgreSQL, MongoDB) or API calls to Amazon MWS, Flipkart API, Shopify Admin API — and you have a full production analytics suite.
+
+---
+
+## 🤖 AI Features
+
+Selytics includes a built-in **AI Analyst** powered by OpenAI. Set your API key in Settings and unlock:
+
+| AI Feature | What It Does |
+|-----------|-------------|
+| **Natural Language Query** | Ask *"Why did revenue drop?"* or *"Which category has the best margins?"* in plain English |
+| **Pricing Recommendations** | Get AI-suggested selling prices that respect your minimum margin threshold |
+| **Promotion Ideas** | AI generates campaign ideas based on your actual sales data patterns |
+| **Anomaly Detection** | Automatic alerts when something unusual happens (e.g., sudden AOV drop, margin spike) |
+
+### Setup AI
+1. Go to ⚙️ Settings in the dashboard
+2. Enter your OpenAI API key
+3. Done. Start asking questions.
+
+> 🔑 Your API key is stored **locally in your browser** — never sent to any server except OpenAI.
+
+---
+
+## 🏗️ Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Backend | Pure PHP 8.2+ (single file, zero dependencies) |
+| Frontend | HTML5 + CSS3 |
+| Styling | Tailwind CSS (via CDN) |
+| Charts | Chart.js (via CDN) |
+| AI | OpenAI GPT-4o-mini / GPT-3.5-turbo |
+| Data | PHP arrays (swappable with any DB/API) |
+| State | Browser localStorage |
+
+**No Composer. No npm. No build step. No database.** Just PHP and a browser.
+
+---
+
+## 📂 Project Structure
+
+```
+selytics/
+├── index.php          # The entire application (frontend + backend + AI)
+├── README.md          # This file
+└── docs/
+    └── Selytics_Documentation.docx  # Full system design & architecture docs
+```
+
+Yes, it's really just one file. That's the point.
+
+---
+
+## 🎨 What's Inside the Dashboard
+
+| Tab | Features |
+|-----|----------|
+| 📈 **Overview** | 8 KPI cards with sparkline trends, revenue & orders chart, platform comparison, best day analysis, category breakdown |
+| 🏷️ **Products** | Top 10 products table, low performers alert, category performance cards |
+| 💰 **Pricing** | Margin calculator with guardrails, price trends, margin distribution, AI pricing |
+| 🎯 **Promotions** | AI promotion ideas, ROI tracking, campaign history, upcoming calendar |
+| 📦 **Inventory** | Stock health cards, days of inventory chart, low stock alerts, category breakdown |
+| 🤖 **AI Analyst** | Chat interface, anomaly detection, quick-action buttons, natural language queries |
+| ⚙️ **Settings** | API key management, dark/light theme toggle |
+
+---
+
+## 🌍 Who Is This For?
+
+- **D2C Founders** running their own stores who need clarity on margins and inventory
+- **Multi-platform Sellers** managing listings across Amazon, Flipkart, Meesho, and more
+- **Category Managers** who need to know which products are winning and which aren't
+- **Operations Teams** tired of juggling 5 different platform dashboards
+- **Aggregators & Brands** managing 10, 50, or 500+ SKUs across categories
+- **Agencies** building analytics dashboards for e-commerce clients
+- **Students & Developers** learning how to build real-world SaaS dashboards
+
+If you sell things online — **Selytics is for you.**
+
+---
+
+## 🔧 Connecting Real Data
+
+Selytics ships with realistic demo data out of the box. To connect your real data:
+
+```php
+// Replace demo data in index.php with real database queries:
+$products = $pdo->query("SELECT * FROM products WHERE date >= NOW() - INTERVAL 30 DAY")->fetchAll();
+
+// Or pull from external APIs:
+$response = file_get_contents('https://api.amazon.com/sales/data');
+$data = json_decode($response, true);
+```
+
+That's it. Your live data flows into beautiful charts instantly.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! This project is open-source under the MIT License.
+
+1. Fork the repo
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License** — use it, modify it, sell it, give it away. It's yours.
+
+```
+MIT License
+
+Copyright (c) 2025 Aman Usmani
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction...
+```
+
+---
+
+## 🙏 Acknowledgements
+
+- [Tailwind CSS](https://tailwindcss.com/) — The utility-first CSS framework
+- [Chart.js](https://www.chartjs.org/) — Beautiful, responsive charts
+- [OpenAI](https://openai.com/) — AI-powered analytics and insights
+
+---
+
+<p align="center">
+  <strong>Built for businesses that want to fly. 🚀</strong>
+  <br><br>
+  Made with ❤️ by <a href="https://github.com/amanusmani">Aman Usmani</a>
+</p>
